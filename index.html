@@ -1,9 +1,73 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
 <body>
-<h1>Hello</h1>
-<h1 id="display">hello</h1>
-<button onclick="change()">change text</button>
+     <h2>Student Registration Form</h2>
 
+    <form action="register" method="post">
+
+        <label>Student ID:</label>
+        <input type="number" name="id" required>
+        <br><br>
+
+        <label>Student Name:</label>
+        <input type="text" name="name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Branch:</label>
+        <input type="text" name="branch" required>
+        <br><br>
+
+        <label>Location:</label>
+        <input type="text" name="location">
+        <br><br>
+
+        <input type="submit" value="Register" class="submit-btn">
+        <input type="reset" value="Clear" class="reset-btn">
+
+    </form>
     <script src="script.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+<!-- 
+    <div class="login-container" onsubmit="validform(event)">
+        <h2>Login</h2>
+
+        <form action="login" method="post">
+
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Enter Username" >
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter Password" >
+            <p id="message"></p>
+
+            <input type="submit" value="Login" class="btn">
+
+        </form>
+    </div> -->
+    <h1>AY sync</h1>
+
+    <button onclick="getImage()" >Get Image</button>
+
+    <img id="display" src="" alt="">
+<script src="./script.js"></script>
 </body>
 </html>
